@@ -67,9 +67,11 @@ label{font-size:12px;font-weight:700;color:var(--muted)}.hidden{display:none!imp
  <div class="notice">Akaun dan simpanan majlis sudah disambungkan. Fasa seterusnya: invitation, RSVP dan QR Guestbook.</div>
 </section>
 </main>
-<script>
+
 const SUPABASE_URL = "https://ewgcvbkdlhxffkemdyme.supabase.co";
-const SUPABASE_sb_publishable_fH-27njOTXO3hX3qEsOoBg_Ydezv8Ka = "sb_publishable_fH-27njOTXO3hX3qEsOoBg_Ydezv8Ka";
+const SUPABASE_ANON_KEY = "sb_publishable_fH-27njOTXO3hX3qEsOoBg_Ydezv8Ka";
+const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+
 const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_sb_publishable_fH-27njOTXO3hX3qEsOoBg_Ydezv8Ka);
 function show(id){['welcome','signup','login','dashboard'].forEach(x=>document.getElementById(x).classList.toggle('hidden',x!==id));window.scrollTo(0,0)}
 function message(id,text){const el=document.getElementById(id);el.textContent=text;el.classList.remove('hidden')}
